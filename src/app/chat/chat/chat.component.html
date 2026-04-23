@@ -1,0 +1,13 @@
+<div class="chat-container">
+    <h2>AI Assistant</h2>
+
+    <input [(ngModel)]="message" placeholder="Ask something..." />
+
+    <button (click)="send()">Send</button>
+
+    <div *ngFor="let item of messages">
+        <p><b>You:</b> {{ item.user }}</p>
+        <p><b>Bot:</b> {{ item.bot }}</p>
+        <hr />
+    </div>
+</div>
